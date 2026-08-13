@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "kmc:templar" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "kmc:templar" }
+    ]
+  }
+}

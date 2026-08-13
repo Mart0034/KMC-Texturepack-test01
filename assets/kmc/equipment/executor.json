@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid": [
+      { "texture": "kmc:executor" }
+    ],
+    "humanoid_leggings": [
+      { "texture": "kmc:executor" }
+    ]
+  }
+}
