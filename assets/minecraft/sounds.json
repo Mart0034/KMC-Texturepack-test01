@@ -1,0 +1,10 @@
+{
+  "music_disc.01-sultans-of-swing": {
+    "sounds": [
+      {
+        "name": "custom/01sultansofswing",
+        "stream": true
+      }
+    ]
+  }
+}
