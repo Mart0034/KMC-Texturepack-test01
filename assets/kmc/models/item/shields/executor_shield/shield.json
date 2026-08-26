@@ -579,7 +579,7 @@
     "thirdperson_righthand": {
       "rotation": [
         68.5,
-        -26,
+        -50,
         1
       ],
       "translation": [
@@ -596,7 +596,7 @@
     "thirdperson_lefthand": {
       "rotation": [
         68.5,
-        -26,
+        -50,
         1
       ],
       "translation": [
