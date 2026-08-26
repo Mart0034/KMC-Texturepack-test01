@@ -1,4 +1,5 @@
 {
+  "parent": "kmc:item/shields/blue_shield/shield",
   "display": {
     "thirdperson_righthand": {
       "rotation": [
